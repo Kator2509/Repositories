@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Art Space</string>
+    <string-array name="photos_text">
+        <item>Р. Кама с набережной г. Набережные Челны</item>
+        <item>Памятник на набережной в г. Набережные Челны</item>
+        <item>Дорога в парке в г. Набережные Челны</item>
+        <item>Вид из парка на р. Кама</item>
+        <item>Второй памтяник на набережной в г. Набережные Челны</item>
+    </string-array>
+</resources>
